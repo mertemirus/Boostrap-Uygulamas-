@@ -1,0 +1,118 @@
+C:\Users\Mert Emir US\Desktop\Boostrap Uygulamaları\Boostrap Uygulamaları\bin\Boostrap Uygulamaları.dll.config
+C:\Users\Mert Emir US\Desktop\Boostrap Uygulamaları\Boostrap Uygulamaları\bin\Boostrap Uygulamaları.dll
+C:\Users\Mert Emir US\Desktop\Boostrap Uygulamaları\Boostrap Uygulamaları\bin\Boostrap Uygulamaları.pdb
+C:\Users\Mert Emir US\Desktop\Boostrap Uygulamaları\Boostrap Uygulamaları\bin\roslyn\csc.exe
+C:\Users\Mert Emir US\Desktop\Boostrap Uygulamaları\Boostrap Uygulamaları\bin\roslyn\csc.exe.config
+C:\Users\Mert Emir US\Desktop\Boostrap Uygulamaları\Boostrap Uygulamaları\bin\roslyn\csc.rsp
+C:\Users\Mert Emir US\Desktop\Boostrap Uygulamaları\Boostrap Uygulamaları\bin\roslyn\csi.exe
+C:\Users\Mert Emir US\Desktop\Boostrap Uygulamaları\Boostrap Uygulamaları\bin\roslyn\csi.exe.config
+C:\Users\Mert Emir US\Desktop\Boostrap Uygulamaları\Boostrap Uygulamaları\bin\roslyn\csi.rsp
+C:\Users\Mert Emir US\Desktop\Boostrap Uygulamaları\Boostrap Uygulamaları\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\Mert Emir US\Desktop\Boostrap Uygulamaları\Boostrap Uygulamaları\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\Mert Emir US\Desktop\Boostrap Uygulamaları\Boostrap Uygulamaları\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\Mert Emir US\Desktop\Boostrap Uygulamaları\Boostrap Uygulamaları\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\Mert Emir US\Desktop\Boostrap Uygulamaları\Boostrap Uygulamaları\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\Mert Emir US\Desktop\Boostrap Uygulamaları\Boostrap Uygulamaları\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\Mert Emir US\Desktop\Boostrap Uygulamaları\Boostrap Uygulamaları\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\Mert Emir US\Desktop\Boostrap Uygulamaları\Boostrap Uygulamaları\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\Mert Emir US\Desktop\Boostrap Uygulamaları\Boostrap Uygulamaları\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\Mert Emir US\Desktop\Boostrap Uygulamaları\Boostrap Uygulamaları\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\Mert Emir US\Desktop\Boostrap Uygulamaları\Boostrap Uygulamaları\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\Mert Emir US\Desktop\Boostrap Uygulamaları\Boostrap Uygulamaları\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Users\Mert Emir US\Desktop\Boostrap Uygulamaları\Boostrap Uygulamaları\bin\roslyn\System.AppContext.dll
+C:\Users\Mert Emir US\Desktop\Boostrap Uygulamaları\Boostrap Uygulamaları\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\Mert Emir US\Desktop\Boostrap Uygulamaları\Boostrap Uygulamaları\bin\roslyn\System.Console.dll
+C:\Users\Mert Emir US\Desktop\Boostrap Uygulamaları\Boostrap Uygulamaları\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Users\Mert Emir US\Desktop\Boostrap Uygulamaları\Boostrap Uygulamaları\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Users\Mert Emir US\Desktop\Boostrap Uygulamaları\Boostrap Uygulamaları\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\Mert Emir US\Desktop\Boostrap Uygulamaları\Boostrap Uygulamaları\bin\roslyn\System.Globalization.Calendars.dll
+C:\Users\Mert Emir US\Desktop\Boostrap Uygulamaları\Boostrap Uygulamaları\bin\roslyn\System.IO.Compression.dll
+C:\Users\Mert Emir US\Desktop\Boostrap Uygulamaları\Boostrap Uygulamaları\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Users\Mert Emir US\Desktop\Boostrap Uygulamaları\Boostrap Uygulamaları\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\Mert Emir US\Desktop\Boostrap Uygulamaları\Boostrap Uygulamaları\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\Mert Emir US\Desktop\Boostrap Uygulamaları\Boostrap Uygulamaları\bin\roslyn\System.Net.Http.dll
+C:\Users\Mert Emir US\Desktop\Boostrap Uygulamaları\Boostrap Uygulamaları\bin\roslyn\System.Net.Sockets.dll
+C:\Users\Mert Emir US\Desktop\Boostrap Uygulamaları\Boostrap Uygulamaları\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\Mert Emir US\Desktop\Boostrap Uygulamaları\Boostrap Uygulamaları\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\Mert Emir US\Desktop\Boostrap Uygulamaları\Boostrap Uygulamaları\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Users\Mert Emir US\Desktop\Boostrap Uygulamaları\Boostrap Uygulamaları\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Users\Mert Emir US\Desktop\Boostrap Uygulamaları\Boostrap Uygulamaları\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Users\Mert Emir US\Desktop\Boostrap Uygulamaları\Boostrap Uygulamaları\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Users\Mert Emir US\Desktop\Boostrap Uygulamaları\Boostrap Uygulamaları\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\Mert Emir US\Desktop\Boostrap Uygulamaları\Boostrap Uygulamaları\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\Mert Emir US\Desktop\Boostrap Uygulamaları\Boostrap Uygulamaları\bin\roslyn\System.ValueTuple.dll
+C:\Users\Mert Emir US\Desktop\Boostrap Uygulamaları\Boostrap Uygulamaları\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Users\Mert Emir US\Desktop\Boostrap Uygulamaları\Boostrap Uygulamaları\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Users\Mert Emir US\Desktop\Boostrap Uygulamaları\Boostrap Uygulamaları\bin\roslyn\System.Xml.XPath.dll
+C:\Users\Mert Emir US\Desktop\Boostrap Uygulamaları\Boostrap Uygulamaları\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Users\Mert Emir US\Desktop\Boostrap Uygulamaları\Boostrap Uygulamaları\bin\roslyn\vbc.exe
+C:\Users\Mert Emir US\Desktop\Boostrap Uygulamaları\Boostrap Uygulamaları\bin\roslyn\vbc.exe.config
+C:\Users\Mert Emir US\Desktop\Boostrap Uygulamaları\Boostrap Uygulamaları\bin\roslyn\vbc.rsp
+C:\Users\Mert Emir US\Desktop\Boostrap Uygulamaları\Boostrap Uygulamaları\bin\roslyn\VBCSCompiler.exe
+C:\Users\Mert Emir US\Desktop\Boostrap Uygulamaları\Boostrap Uygulamaları\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\Mert Emir US\Desktop\Boostrap Uygulamaları\Boostrap Uygulamaları\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\Mert Emir US\Desktop\Boostrap Uygulamaları\Boostrap Uygulamaları\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\Mert Emir US\Desktop\Boostrap Uygulamaları\Boostrap Uygulamaları\obj\Debug\Boostrap Uygulamaları.csproj.AssemblyReference.cache
+C:\Users\Mert Emir US\Desktop\Boostrap Uygulamaları\Boostrap Uygulamaları\obj\Debug\Boostrap Uygulamaları.csproj.CoreCompileInputs.cache
+C:\Users\Mert Emir US\Desktop\Boostrap Uygulamaları\Boostrap Uygulamaları\obj\Debug\Boostrap.1F81EE46.Up2Date
+C:\Users\Mert Emir US\Desktop\Boostrap Uygulamaları\Boostrap Uygulamaları\obj\Debug\Boostrap Uygulamaları.dll
+C:\Users\Mert Emir US\Desktop\Boostrap Uygulamaları\Boostrap Uygulamaları\obj\Debug\Boostrap Uygulamaları.pdb
+C:\Users\merte\OneDrive\Desktop\2. Sınıf\Güz\İnternet Tabanlı Programlama\İTP ÖDEVLER\Boostrap Uygulamaları\Boostrap Uygulamaları\bin\Boostrap Uygulamaları.dll.config
+C:\Users\merte\OneDrive\Desktop\2. Sınıf\Güz\İnternet Tabanlı Programlama\İTP ÖDEVLER\Boostrap Uygulamaları\Boostrap Uygulamaları\bin\Boostrap Uygulamaları.dll
+C:\Users\merte\OneDrive\Desktop\2. Sınıf\Güz\İnternet Tabanlı Programlama\İTP ÖDEVLER\Boostrap Uygulamaları\Boostrap Uygulamaları\bin\Boostrap Uygulamaları.pdb
+C:\Users\merte\OneDrive\Desktop\2. Sınıf\Güz\İnternet Tabanlı Programlama\İTP ÖDEVLER\Boostrap Uygulamaları\Boostrap Uygulamaları\bin\roslyn\csc.exe
+C:\Users\merte\OneDrive\Desktop\2. Sınıf\Güz\İnternet Tabanlı Programlama\İTP ÖDEVLER\Boostrap Uygulamaları\Boostrap Uygulamaları\bin\roslyn\csc.exe.config
+C:\Users\merte\OneDrive\Desktop\2. Sınıf\Güz\İnternet Tabanlı Programlama\İTP ÖDEVLER\Boostrap Uygulamaları\Boostrap Uygulamaları\bin\roslyn\csc.rsp
+C:\Users\merte\OneDrive\Desktop\2. Sınıf\Güz\İnternet Tabanlı Programlama\İTP ÖDEVLER\Boostrap Uygulamaları\Boostrap Uygulamaları\bin\roslyn\csi.exe
+C:\Users\merte\OneDrive\Desktop\2. Sınıf\Güz\İnternet Tabanlı Programlama\İTP ÖDEVLER\Boostrap Uygulamaları\Boostrap Uygulamaları\bin\roslyn\csi.exe.config
+C:\Users\merte\OneDrive\Desktop\2. Sınıf\Güz\İnternet Tabanlı Programlama\İTP ÖDEVLER\Boostrap Uygulamaları\Boostrap Uygulamaları\bin\roslyn\csi.rsp
+C:\Users\merte\OneDrive\Desktop\2. Sınıf\Güz\İnternet Tabanlı Programlama\İTP ÖDEVLER\Boostrap Uygulamaları\Boostrap Uygulamaları\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\merte\OneDrive\Desktop\2. Sınıf\Güz\İnternet Tabanlı Programlama\İTP ÖDEVLER\Boostrap Uygulamaları\Boostrap Uygulamaları\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\merte\OneDrive\Desktop\2. Sınıf\Güz\İnternet Tabanlı Programlama\İTP ÖDEVLER\Boostrap Uygulamaları\Boostrap Uygulamaları\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\merte\OneDrive\Desktop\2. Sınıf\Güz\İnternet Tabanlı Programlama\İTP ÖDEVLER\Boostrap Uygulamaları\Boostrap Uygulamaları\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\merte\OneDrive\Desktop\2. Sınıf\Güz\İnternet Tabanlı Programlama\İTP ÖDEVLER\Boostrap Uygulamaları\Boostrap Uygulamaları\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\merte\OneDrive\Desktop\2. Sınıf\Güz\İnternet Tabanlı Programlama\İTP ÖDEVLER\Boostrap Uygulamaları\Boostrap Uygulamaları\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\merte\OneDrive\Desktop\2. Sınıf\Güz\İnternet Tabanlı Programlama\İTP ÖDEVLER\Boostrap Uygulamaları\Boostrap Uygulamaları\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\merte\OneDrive\Desktop\2. Sınıf\Güz\İnternet Tabanlı Programlama\İTP ÖDEVLER\Boostrap Uygulamaları\Boostrap Uygulamaları\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\merte\OneDrive\Desktop\2. Sınıf\Güz\İnternet Tabanlı Programlama\İTP ÖDEVLER\Boostrap Uygulamaları\Boostrap Uygulamaları\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\merte\OneDrive\Desktop\2. Sınıf\Güz\İnternet Tabanlı Programlama\İTP ÖDEVLER\Boostrap Uygulamaları\Boostrap Uygulamaları\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\merte\OneDrive\Desktop\2. Sınıf\Güz\İnternet Tabanlı Programlama\İTP ÖDEVLER\Boostrap Uygulamaları\Boostrap Uygulamaları\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\merte\OneDrive\Desktop\2. Sınıf\Güz\İnternet Tabanlı Programlama\İTP ÖDEVLER\Boostrap Uygulamaları\Boostrap Uygulamaları\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Users\merte\OneDrive\Desktop\2. Sınıf\Güz\İnternet Tabanlı Programlama\İTP ÖDEVLER\Boostrap Uygulamaları\Boostrap Uygulamaları\bin\roslyn\System.AppContext.dll
+C:\Users\merte\OneDrive\Desktop\2. Sınıf\Güz\İnternet Tabanlı Programlama\İTP ÖDEVLER\Boostrap Uygulamaları\Boostrap Uygulamaları\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\merte\OneDrive\Desktop\2. Sınıf\Güz\İnternet Tabanlı Programlama\İTP ÖDEVLER\Boostrap Uygulamaları\Boostrap Uygulamaları\bin\roslyn\System.Console.dll
+C:\Users\merte\OneDrive\Desktop\2. Sınıf\Güz\İnternet Tabanlı Programlama\İTP ÖDEVLER\Boostrap Uygulamaları\Boostrap Uygulamaları\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Users\merte\OneDrive\Desktop\2. Sınıf\Güz\İnternet Tabanlı Programlama\İTP ÖDEVLER\Boostrap Uygulamaları\Boostrap Uygulamaları\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Users\merte\OneDrive\Desktop\2. Sınıf\Güz\İnternet Tabanlı Programlama\İTP ÖDEVLER\Boostrap Uygulamaları\Boostrap Uygulamaları\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\merte\OneDrive\Desktop\2. Sınıf\Güz\İnternet Tabanlı Programlama\İTP ÖDEVLER\Boostrap Uygulamaları\Boostrap Uygulamaları\bin\roslyn\System.Globalization.Calendars.dll
+C:\Users\merte\OneDrive\Desktop\2. Sınıf\Güz\İnternet Tabanlı Programlama\İTP ÖDEVLER\Boostrap Uygulamaları\Boostrap Uygulamaları\bin\roslyn\System.IO.Compression.dll
+C:\Users\merte\OneDrive\Desktop\2. Sınıf\Güz\İnternet Tabanlı Programlama\İTP ÖDEVLER\Boostrap Uygulamaları\Boostrap Uygulamaları\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Users\merte\OneDrive\Desktop\2. Sınıf\Güz\İnternet Tabanlı Programlama\İTP ÖDEVLER\Boostrap Uygulamaları\Boostrap Uygulamaları\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\merte\OneDrive\Desktop\2. Sınıf\Güz\İnternet Tabanlı Programlama\İTP ÖDEVLER\Boostrap Uygulamaları\Boostrap Uygulamaları\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\merte\OneDrive\Desktop\2. Sınıf\Güz\İnternet Tabanlı Programlama\İTP ÖDEVLER\Boostrap Uygulamaları\Boostrap Uygulamaları\bin\roslyn\System.Net.Http.dll
+C:\Users\merte\OneDrive\Desktop\2. Sınıf\Güz\İnternet Tabanlı Programlama\İTP ÖDEVLER\Boostrap Uygulamaları\Boostrap Uygulamaları\bin\roslyn\System.Net.Sockets.dll
+C:\Users\merte\OneDrive\Desktop\2. Sınıf\Güz\İnternet Tabanlı Programlama\İTP ÖDEVLER\Boostrap Uygulamaları\Boostrap Uygulamaları\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\merte\OneDrive\Desktop\2. Sınıf\Güz\İnternet Tabanlı Programlama\İTP ÖDEVLER\Boostrap Uygulamaları\Boostrap Uygulamaları\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\merte\OneDrive\Desktop\2. Sınıf\Güz\İnternet Tabanlı Programlama\İTP ÖDEVLER\Boostrap Uygulamaları\Boostrap Uygulamaları\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Users\merte\OneDrive\Desktop\2. Sınıf\Güz\İnternet Tabanlı Programlama\İTP ÖDEVLER\Boostrap Uygulamaları\Boostrap Uygulamaları\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Users\merte\OneDrive\Desktop\2. Sınıf\Güz\İnternet Tabanlı Programlama\İTP ÖDEVLER\Boostrap Uygulamaları\Boostrap Uygulamaları\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Users\merte\OneDrive\Desktop\2. Sınıf\Güz\İnternet Tabanlı Programlama\İTP ÖDEVLER\Boostrap Uygulamaları\Boostrap Uygulamaları\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Users\merte\OneDrive\Desktop\2. Sınıf\Güz\İnternet Tabanlı Programlama\İTP ÖDEVLER\Boostrap Uygulamaları\Boostrap Uygulamaları\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\merte\OneDrive\Desktop\2. Sınıf\Güz\İnternet Tabanlı Programlama\İTP ÖDEVLER\Boostrap Uygulamaları\Boostrap Uygulamaları\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\merte\OneDrive\Desktop\2. Sınıf\Güz\İnternet Tabanlı Programlama\İTP ÖDEVLER\Boostrap Uygulamaları\Boostrap Uygulamaları\bin\roslyn\System.ValueTuple.dll
+C:\Users\merte\OneDrive\Desktop\2. Sınıf\Güz\İnternet Tabanlı Programlama\İTP ÖDEVLER\Boostrap Uygulamaları\Boostrap Uygulamaları\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Users\merte\OneDrive\Desktop\2. Sınıf\Güz\İnternet Tabanlı Programlama\İTP ÖDEVLER\Boostrap Uygulamaları\Boostrap Uygulamaları\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Users\merte\OneDrive\Desktop\2. Sınıf\Güz\İnternet Tabanlı Programlama\İTP ÖDEVLER\Boostrap Uygulamaları\Boostrap Uygulamaları\bin\roslyn\System.Xml.XPath.dll
+C:\Users\merte\OneDrive\Desktop\2. Sınıf\Güz\İnternet Tabanlı Programlama\İTP ÖDEVLER\Boostrap Uygulamaları\Boostrap Uygulamaları\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Users\merte\OneDrive\Desktop\2. Sınıf\Güz\İnternet Tabanlı Programlama\İTP ÖDEVLER\Boostrap Uygulamaları\Boostrap Uygulamaları\bin\roslyn\vbc.exe
+C:\Users\merte\OneDrive\Desktop\2. Sınıf\Güz\İnternet Tabanlı Programlama\İTP ÖDEVLER\Boostrap Uygulamaları\Boostrap Uygulamaları\bin\roslyn\vbc.exe.config
+C:\Users\merte\OneDrive\Desktop\2. Sınıf\Güz\İnternet Tabanlı Programlama\İTP ÖDEVLER\Boostrap Uygulamaları\Boostrap Uygulamaları\bin\roslyn\vbc.rsp
+C:\Users\merte\OneDrive\Desktop\2. Sınıf\Güz\İnternet Tabanlı Programlama\İTP ÖDEVLER\Boostrap Uygulamaları\Boostrap Uygulamaları\bin\roslyn\VBCSCompiler.exe
+C:\Users\merte\OneDrive\Desktop\2. Sınıf\Güz\İnternet Tabanlı Programlama\İTP ÖDEVLER\Boostrap Uygulamaları\Boostrap Uygulamaları\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\merte\OneDrive\Desktop\2. Sınıf\Güz\İnternet Tabanlı Programlama\İTP ÖDEVLER\Boostrap Uygulamaları\Boostrap Uygulamaları\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\merte\OneDrive\Desktop\2. Sınıf\Güz\İnternet Tabanlı Programlama\İTP ÖDEVLER\Boostrap Uygulamaları\Boostrap Uygulamaları\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\merte\OneDrive\Desktop\2. Sınıf\Güz\İnternet Tabanlı Programlama\İTP ÖDEVLER\Boostrap Uygulamaları\Boostrap Uygulamaları\obj\Debug\Boostrap Uygulamaları.csproj.AssemblyReference.cache
+C:\Users\merte\OneDrive\Desktop\2. Sınıf\Güz\İnternet Tabanlı Programlama\İTP ÖDEVLER\Boostrap Uygulamaları\Boostrap Uygulamaları\obj\Debug\Boostrap Uygulamaları.csproj.CoreCompileInputs.cache
+C:\Users\merte\OneDrive\Desktop\2. Sınıf\Güz\İnternet Tabanlı Programlama\İTP ÖDEVLER\Boostrap Uygulamaları\Boostrap Uygulamaları\obj\Debug\Boostrap.1F81EE46.Up2Date
+C:\Users\merte\OneDrive\Desktop\2. Sınıf\Güz\İnternet Tabanlı Programlama\İTP ÖDEVLER\Boostrap Uygulamaları\Boostrap Uygulamaları\obj\Debug\Boostrap Uygulamaları.dll
+C:\Users\merte\OneDrive\Desktop\2. Sınıf\Güz\İnternet Tabanlı Programlama\İTP ÖDEVLER\Boostrap Uygulamaları\Boostrap Uygulamaları\obj\Debug\Boostrap Uygulamaları.pdb

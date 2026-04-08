@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\merte\\OneDrive\\Desktop\\2. S\u0131n\u0131f\\G\u00FCz\\\u0130nternet Tabanl\u0131 Programlama\\\u0130TP \u00D6DEVLER\\Boostrap Uygulamalar\u0131\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{875DBACD-D412-4364-9BC6-86FF7CBE36A2}|Boostrap Uygulamalar\u0131\\Boostrap Uygulamalar\u0131.csproj|c:\\users\\merte\\onedrive\\desktop\\2. s\u0131n\u0131f\\g\u00FCz\\\u0130nternet tabanl\u0131 programlama\\\u0130tp \u00F6devler\\boostrap uygulamalar\u0131\\boostrap uygulamalar\u0131\\webform1.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{875DBACD-D412-4364-9BC6-86FF7CBE36A2}|Boostrap Uygulamalar\u0131\\Boostrap Uygulamalar\u0131.csproj|solutionrelative:boostrap uygulamalar\u0131\\webform1.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "WebForm1.aspx",
+              "DocumentMoniker": "C:\\Users\\merte\\OneDrive\\Desktop\\2. S\u0131n\u0131f\\G\u00FCz\\\u0130nternet Tabanl\u0131 Programlama\\\u0130TP \u00D6DEVLER\\Boostrap Uygulamalar\u0131\\Boostrap Uygulamalar\u0131\\WebForm1.aspx",
+              "RelativeDocumentMoniker": "Boostrap Uygulamalar\u0131\\WebForm1.aspx",
+              "ToolTip": "C:\\Users\\merte\\OneDrive\\Desktop\\2. S\u0131n\u0131f\\G\u00FCz\\\u0130nternet Tabanl\u0131 Programlama\\\u0130TP \u00D6DEVLER\\Boostrap Uygulamalar\u0131\\Boostrap Uygulamalar\u0131\\WebForm1.aspx",
+              "RelativeToolTip": "Boostrap Uygulamalar\u0131\\WebForm1.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-04-08T17:38:45.228Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
